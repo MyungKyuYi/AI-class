@@ -348,7 +348,7 @@
 [https://chatgpt.com/s/t_6a2a4dccc5348191b7cf97beb14ed445]
 
 19. Transformer는 CNN보다 inductive bias가 약하다고 말하는 이유는 무엇인가요?
-
+[https://chatgpt.com/c/6b10bf73-bdb0-8320-a131-ba9698ec4829]
 20. 데이터가 적은 경우 CNN이 Transformer보다 유리할 수 있는 이유는 무엇인가요?
 
 21. 데이터가 충분히 큰 경우 Transformer가 강력한 성능을 보일 수 있는 이유는 무엇인가요?
